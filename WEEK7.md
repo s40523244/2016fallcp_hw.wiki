@@ -1,3 +1,6 @@
+學習SciTE的使用
+leo的使用方法
+練習範例:
 data3 = open("w6_group.txt").read()
 group = data3.splitlines()
 result_g = []
